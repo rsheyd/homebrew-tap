@@ -1,8 +1,8 @@
 class Gdms < Formula
   desc "Synchronize Google Docs/Sheets with local Markdown/CSV files"
   homepage "https://github.com/rsheyd/google-docs-markdown-sync"
-  url "https://github.com/rsheyd/google-docs-markdown-sync/archive/refs/tags/v0.8.12.tar.gz"
-  sha256 "06d270199452e38527831f70c0cf79695c75239582203b972fe9cacfc5c293f5"
+  url "https://github.com/rsheyd/google-docs-markdown-sync/archive/refs/tags/v0.8.13.tar.gz"
+  sha256 "a50b83177d895e149c567e6fc737474526908815a54dca73b0cbe8abe0ce4a60"
   license "MIT"
 
   depends_on "node"
